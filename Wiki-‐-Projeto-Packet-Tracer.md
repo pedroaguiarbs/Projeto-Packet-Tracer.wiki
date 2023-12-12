@@ -9,7 +9,7 @@
 #### Curso: Bacharelado em Ciência da Computação - 6º Período
 <br>
 
-# <div align="center">Projeto Packet Tracer</div>
+# <div align="center">Projeto Packet Tracer - Simulação de Rede</div>
 
 <div align="justify">
 
