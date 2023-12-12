@@ -59,7 +59,7 @@ Primeiro eu defini os endereços de IP e Gateway da Rede A, sendo eles os seguin
 Exemplo de configuração PC1
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/105c2a00-c344-4722-a606-ac2bd4e2538b" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/105c2a00-c344-4722-a606-ac2bd4e2538b" height="150">
 </p>
 
 Com esse valores definidos, conectei os computadores ao switch utilizando os cabos  cabos straight-through, conectando-se através das portas FastEthernet de cada equipamento. Os Switches funcionam como pontes de conexão para as máquinas, por isso apenas conectá-los via cabo de rede já é suficiente, sem a necessidade de nenhuma configuração adicional no equipamento. 
@@ -70,7 +70,7 @@ Com esse valores definidos, conectei os computadores ao switch utilizando os cab
 * Gateway: 192.168.20.254 .
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/8138f502-720d-4ec4-9955-a92daa7db5aa" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/8138f502-720d-4ec4-9955-a92daa7db5aa" height="150">
 </p>
 
 Na rede B, além da presença do Switch, houve o uso de um Hub. Por isso, dividi 5 máquinas para conexão direta em cada equipamento, mas usando um deles como fonte central de dados, que no caso foi o Switch. Dessa forma 5 computadores estavam conectados diretamente ao Switch, enquanto os demais conectam-se primeiro ao Hub, este por sua vez era conectado ao Switch (Todos conectados com cabos straight-through via Fast Ethernet).
@@ -81,7 +81,7 @@ Na rede B, além da presença do Switch, houve o uso de um Hub. Por isso, dividi
 * Gateway: 192.168.30.254.
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/7a83de42-1275-41b4-8a7f-4feb4b11bed7" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/7a83de42-1275-41b4-8a7f-4feb4b11bed7" height="150">
 </p>
 
 Na rede C, as 5 máquinas foram conectadas ao Hub que por sua vez conecta-se ao Switch. Todas as conexões feitas com cabos straight-through via portas FastEthernet.
@@ -96,19 +96,19 @@ Rede A
 O IP da rede A é o Gateway das máquinas de A. Esses valores precisam ser compatíveis para que haja uma conectividade entre os equipamentos.
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/dab73052-bf11-4107-ac9d-961c1349116c" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/dab73052-bf11-4107-ac9d-961c1349116c" height="250">
 </p>
 
 Rede B
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/3279afd6-98e8-4b43-8229-25463a80e125" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/3279afd6-98e8-4b43-8229-25463a80e125" height="250">
 </p>
 
 Rede C
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/9903d475-8ab4-4ba2-ac96-7df839d32d23" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/9903d475-8ab4-4ba2-ac96-7df839d32d23" height="250">
 </p>
 
 Para  que haja conectividade entre o roteador 1 e 2, as portas destinadas a se conectarem um ao outro precisam de um endereço de IP próprio e que estejam na mesma faixa de máscara de rede. Eu defini da seguinte forma:
@@ -116,13 +116,13 @@ Para  que haja conectividade entre o roteador 1 e 2, as portas destinadas a se c
 Roteador 1: 192.168.0.1
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/6cfd9191-a63c-49e5-b131-0b3f96236ef3" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/6cfd9191-a63c-49e5-b131-0b3f96236ef3" height="250">
 </p>
 
 Roteador 2: 192.168.0.2
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/d31a2709-61aa-4bac-9720-ef0c018d8db6" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/d31a2709-61aa-4bac-9720-ef0c018d8db6" height="250">
 </p>
 
 No roteador 2 também foi configurada a conexão entre o mesmo e o servidor da empresa, que ocorreu da seguinte forma:
@@ -130,7 +130,7 @@ No roteador 2 também foi configurada a conexão entre o mesmo e o servidor da e
 Endereço de IP: 10.0.0.254 (Apontando para o Gateway do Servidor)
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/0b2ea2f8-4791-449d-8c83-c4bc1de0198b" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/0b2ea2f8-4791-449d-8c83-c4bc1de0198b" height="250">
 </p>
 
 ### Servidor
@@ -140,7 +140,7 @@ Mesmo que a atividade não tenha exigido o uso desse equipamento, o servidor foi
 * Gateway: 10.0.0.254
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/80a7c015-83c0-4689-913c-0d163803b197" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/80a7c015-83c0-4689-913c-0d163803b197" height="150">
 </p>
 
 ### 2.5 Definindo as Rotas
@@ -150,14 +150,14 @@ Roteador 1
 Só uma rota foi configurada pois ele precisa apenas do caminho para se conectar ao servidor.
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/992c08be-f9cf-44f6-89e8-d3c71cc5a44a" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/992c08be-f9cf-44f6-89e8-d3c71cc5a44a" height="80">
 </p>
 
 Roteador 2
 3 rotas foram configuradas pois ele precisa saber os caminhos da rede A, B e C.
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/a38504b8-71ea-48ae-a157-7e9cab51cf7c" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/a38504b8-71ea-48ae-a157-7e9cab51cf7c" height="150">
 </p>
 
 ### 3. Teste da Rede
@@ -166,34 +166,37 @@ Para esse teste vamos usar o PC1 da Rede A. Utilizando o comando Ping, vamos ver
 No teste 1, foi testado a conexão dele com o PC 8 da rede A. Conectividade Aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/5c096c53-e2c0-405f-b415-6915335311b4" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/5c096c53-e2c0-405f-b415-6915335311b4" height="250">
 </p>
 
 No teste 2, testamos a conexão com o PC 14 da Rede B. Conectividade Aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/5c096c53-e2c0-405f-b415-6915335311b4" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/5c096c53-e2c0-405f-b415-6915335311b4" height="250">
 </p>
 
 No Teste 3, conexão feita com o PC 22 da rede C. Conectividade Aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/4d3ed3e7-8fc4-4223-9e92-7fad32a54ddb" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/4d3ed3e7-8fc4-4223-9e92-7fad32a54ddb" height="250">
 </p>
 
 No teste 4, teste a conectividade com o servidor. Conectividade aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/4d3ed3e7-8fc4-4223-9e92-7fad32a54ddb" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/4d3ed3e7-8fc4-4223-9e92-7fad32a54ddb" height="250">
 </p>
 
 Demonstrando na prática a função didática do servidor, ao colocar o endereço de IP dele no Web browser, ele gera uma pequena página html que eu criei pra exemplificar.
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/9cbd394d-c391-417e-b912-378dbb7e9c1c" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/9cbd394d-c391-417e-b912-378dbb7e9c1c" height="350">
 </p>
 
 Esses testes demonstra como todas as conectividades ocorrem com sucesso, mostrando que as configurações de rotas ocorram conforme o planejado
+
+
+***
 
 
 ### Parte 2
@@ -220,7 +223,7 @@ Ele confia no seu trabalho, e quer comunicação total entre os dois prédios! O
 Escolhidos os equipamentos, rede montada da seguinte forma:
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/c5929176-bc5f-49cc-9435-2c57db35a73f" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/c5929176-bc5f-49cc-9435-2c57db35a73f" height="500">
 </p>
 
 Muitos tópicos serão brevemente abordados a partir daqui devido a grandes semelhanças com aquilo que já foi abordado anteriormente. Vamos prosseguir
@@ -234,7 +237,7 @@ Muitos tópicos serão brevemente abordados a partir daqui devido a grandes seme
 Exemplo de configuração do PC 1 da Rede A (Prédio 2)
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/4eb18be5-42f0-46fb-8936-72f07ae609b3" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/4eb18be5-42f0-46fb-8936-72f07ae609b3" height="150">
 </p>
 
 ### 2.2 Rede B
@@ -251,7 +254,7 @@ A etapa de configuração deste equipamento é bem simples, basta a conexão de 
 Exemplo de configuração do Access Point 1
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/c4e9e0b9-0bc5-43b4-8e5e-5d4b9110a115" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/c4e9e0b9-0bc5-43b4-8e5e-5d4b9110a115" height="250">
 </p>
 
 Depois dessa configuração, quando vamos na ferramenta de configuração wireless dos notebooks, basta procurar a rede, e colocar a senha que a conexão ocorre automaticamente. Segue o exemplo de como funciona esse interface abaixo
@@ -299,7 +302,7 @@ Roteador 3 (Prédio 2)
 Rotas do roteador 3
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/ad1df9d9-db31-4c0e-a119-851da4cfce2d" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/ad1df9d9-db31-4c0e-a119-851da4cfce2d" height="350">
 </p>
 
 Configuração do Roteador 2 (Prédio 1)
@@ -311,16 +314,16 @@ Configuração do Roteador 2 (Prédio 1)
 Rotas configuradas no roteador 2
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/cbb2bd8d-78cc-4856-b99c-9ce7a90098d4" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/cbb2bd8d-78cc-4856-b99c-9ce7a90098d4" height="250">
 </p>
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/c4b8d17c-bdce-4185-953d-2c042b83c96b" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/c4b8d17c-bdce-4185-953d-2c042b83c96b" height="34">
 </p>
 
 Rotas configuradas no Roteador 1
 
-32 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/7b75ef14-456a-4047-8288-aee7f57b4687" height="400">
+<p align="center">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/7b75ef14-456a-4047-8288-aee7f57b4687" height="250">
 </p>
 
 ### 3. Testes da Rede
@@ -328,24 +331,24 @@ Usando o PC 1 do Prédio 2, vamos ao testes.
 No teste 1, verficamos a conexão dele com o PC 12 do Prédio 2. Conectividade aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/a17e4b1c-1702-47ef-817d-cca24ac291a9" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/a17e4b1c-1702-47ef-817d-cca24ac291a9" height="250">
 </p>
 
 No teste 2, verificamos a conexão com um notebook da rede B. Conectividade aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/5979b749-c809-4e37-b4ce-4c5e7d9e039b" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/5979b749-c809-4e37-b4ce-4c5e7d9e039b" height="250">
 </p>
 
 No teste 3, veriicamos a conexão com um notebook de rede C. conectividade aprovada
 
 <p align="center">
-<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/9006a374-dc6d-41fd-84cf-1e8e19d65bf4" height="400">
+<img src="https://github.com/pedroaguiarbs/Projeto-Packet-Tracer/assets/68868816/9006a374-dc6d-41fd-84cf-1e8e19d65bf4" height="250">
 </p>
 
 Para o teste final, vamos verificar a conectividade do PC 5 do prédio 1, com o PC 3 do prédio 2. Conectividade aprovada. Todos os prédios estão devidamente conectados.
 
-### Conclusão
+## Conclusão
 Por mais que esse trabalho pareça um simples teste de conexões bem simples, obtivemos na sua conclusão todas as necessidades do projeto. Eu aprendi muito com esse trabalho por prática de uma forma bem real aquilo que nós estudantes de cursos em Computação vamos nos deparar no futuro, o que acrescenta bastante ao nosso conhecimento e currículo. 
 
 
